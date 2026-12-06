@@ -1,31 +1,79 @@
-SHIVANI MOHITE - PERSONAL PORTFOLIO
+# Shivani Mohite | Personal Portfolio
 
-HOW TO RUN
-1. Extract the ZIP folder.
-2. Open the extracted folder.
-3. Double-click index.html to open the portfolio in your browser.
+Welcome to my personal portfolio! This website showcases my technical skills, projects, education, internship experience, achievements, and journey as an aspiring software developer.
 
-The portfolio is a static HTML, CSS and JavaScript website. No server or installation is required.
+## 🌐 Live Portfolio
 
-SECTIONS
-- Home and profile
-- About Me
-- Technical Skills (including Core Computer Science Subjects)
-- Projects (illustrated project covers, stacked horizontal project cards)
-- Internship, education, leadership and achievements
-- Contact
+[View My Portfolio](https://shivanimohite710-wq.github.io/)
 
-PROJECT LINKS
-- Little Genius Learning Hub: https://github.com/shivanimohite710-wq/Little-Genius-Learning-Hub
+## 👩‍💻 About Me
 
-CONTACT
-Email: Shivanimohite710@gmail.com
-GitHub: https://github.com/shivanimohite710-wq
-LinkedIn: https://www.linkedin.com/in/shivani-mohite-255438321
+I am Shivani Mohite, a Computer Science and Engineering student at Tatyasaheb Kore Institute of Engineering and Technology (TKIET), Warananagar.
 
-Note: Google Fonts requires an internet connection. All local images, resume and certificate assets are included in the assets folder.
+I am passionate about software development, web technologies, and Artificial Intelligence and Machine Learning. I enjoy learning new technologies and building practical projects.
 
+## 🛠️ Technologies Used
 
-Latest updates:
-- Technical skills now list Android Development (Java) and Database (MySQL) separately. Android Studio is listed under Tools & Platforms.
-- Added the actual Little Genius Learning Hub screenshots supplied earlier, with clickable previews for each page.
+- **HTML** – Website structure
+- **CSS** – Styling, responsive layouts, and animations
+- **JavaScript** – Interactive features and dynamic effects
+- **PHP** – Backend functionality and contact form
+
+## ✨ Portfolio Features
+
+- Modern white and lavender design
+- Animated hero section
+- About Me section
+- Technical skills showcase
+- Interactive project cards
+- Education and experience details
+- Achievements and certifications
+- Contact section
+- Responsive design for different screen sizes
+- Smooth scrolling and hover animations
+
+## 🚀 Projects
+
+### 1. Little Genius Learning Hub
+An interactive web-based learning platform for children featuring alphabet learning, numbers, colours, flowers, stories, quizzes, and score tracking.
+
+**Technologies:** HTML, CSS, PHP, MySQL, JavaScript
+
+### 2. Solar Panel Fault Detection
+A CNN-based image classification project designed to identify different solar panel conditions using image processing and deep learning.
+
+**Technologies:** Python, TensorFlow, Keras, OpenCV
+
+## 🏆 Achievements & Leadership
+
+- Warana Project Based Learning Award
+- Secretary – LogiCode Coding Club, TKIET
+
+## 🎓 Education
+
+- **B.Tech – Computer Science and Engineering**  
+  Tatyasaheb Kore Institute of Engineering and Technology, Warananagar
+
+- **Diploma – Information Technology**  
+  Government Residential Women's Polytechnic, Tasgaon
+
+## 💼 Internship
+
+**Data Science and Artificial Intelligence Intern**  
+RacksonsIT Developers Private Limited, Pune
+
+Worked with Python, NumPy, Pandas, Machine Learning, Artificial Intelligence, and Computer Vision.
+
+## 📬 Contact
+
+Feel free to connect with me through my portfolio's contact section or my professional profiles.
+
+- **GitHub:** https://github.com/shivanimohite710-wq
+- **LinkedIn:** Add your LinkedIn profile URL here.
+- **Email:** Add your professional email address here.
+
+---
+
+⭐ Thank you for visiting my portfolio!
+
+*Designed and developed by Shivani Mohite using HTML, CSS, JavaScript, and PHP.*
