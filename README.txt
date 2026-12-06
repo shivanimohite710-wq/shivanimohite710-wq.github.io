@@ -1,3 +1,14 @@
+# 👋 Hi, I'm Shivani Mohite!
+
+### Aspiring Software Developer | Web & AIML
+
+Welcome to my personal portfolio!
+
+🚀 **[CLICK HERE TO VISIT MY PORTFOLIO](https://shivanimohite710-wq.github.io/)**
+
+Explore my skills, projects, education, internship experience and achievements.
+
+---
 # Shivani Mohite | Personal Portfolio
 
 Welcome to my personal portfolio! This website showcases my technical skills, projects, education, internship experience, achievements, and journey as an aspiring software developer.
